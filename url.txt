@@ -6,3 +6,11 @@ https://dropdrive.rip/d/0n1cNxZ7 gtav_part5.zip
 https://dropdrive.rip/d/0QCmEM2y gtav_part6.zip
 https://dropdrive.rip/d/S8KjThig gtav_part7.zip
 https://dropdrive.rip/d/odZNYouT gtav_part8.zip
+
+[UPDATE]
+version=1
+title=Исправление пролога
+size=7,68 ГБ
+parts=2
+url1=https://dropdrive.rip/d/PiWKfawJ
+url2=https://dropdrive.rip/d/71Tw0w0T
