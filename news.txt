@@ -1,15 +1,7 @@
 [news]
-id=3.2.8-important
-subtitle=Важная информация
-title=Объявление
-text=Поддержка порта продолжается!
-button=Закрыть
-enabled=true
-
-[news]
-id=3.2.7-controls
+id=3.4.0-controls
 subtitle=Новости порта 3.2.8
 title=Важное объявление
-text=СКОРО
+text=Обновлен дизайн, починка сюжета, фикс модов.
 button=Понятно
 enabled=true
