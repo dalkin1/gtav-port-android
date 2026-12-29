@@ -14,3 +14,6 @@ size=7,68 ГБ
 parts=2
 url1=https://dropdrive.rip/d/PiWKfawJ
 url2=https://dropdrive.rip/d/71Tw0w0T
+
+[VPS]
+url=http://31.76.108.196:8080/game/
